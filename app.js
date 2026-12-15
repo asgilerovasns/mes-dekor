@@ -125,7 +125,7 @@
         note ? `• Proje Detayı: ${note}` : null
       ].filter(Boolean);
 
-      const url = `https://wa.me/905528522863?text=${encodeURIComponent(lines.join('\n'))}`;
+      const url = `https://wa.me/905077093463?text=${encodeURIComponent(lines.join('\n'))}`;
       window.open(url, '_blank', 'noopener,noreferrer');
     });
   }
